@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Aanleveringen xmlns="http://www.geostandaarden.nl/bestanden-ow/manifest-ow">
+  <domein>omgevingswet</domein>
+  <Aanlevering>
+    <WorkIDRegeling>/akn/nl/act/gm0363/2025/R_2025071016_0503238</WorkIDRegeling>
+    <DoelID>/join/id/proces/gm0363/2025/D_2025071016_0503238_2</DoelID>
+    <Bestand>
+      <naam>owRegeltekst.xml</naam>
+      <objecttype>Regeltekst</objecttype>
+      <objecttype>RegelVoorIedereen</objecttype>
+    </Bestand>
+  </Aanlevering>
+</Aanleveringen>
