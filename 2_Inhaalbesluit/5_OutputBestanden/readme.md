@@ -27,6 +27,9 @@ Er dienen bij het inhaalbesluit veel XPO's afgebroken te worden, omdat anders de
 3.5 ozon --> nieuwe toestand van inhaalbesluit, hierbij is het inhaalbesluit verwerkt en is er geen einddatum gezet
 bestaande toestand van ingehaalde besluit, hierbij is het ingehaalde besluit nogTeVerwerken
 de regelingversie ontstaan uit het inhaalbesluit staat in de inhoud
+
+> In de vorm van 1.9.0 (`Toestand`) krijgt de toestand van het inhaalbesluit hier wel meteen een einddatum: de toestand van het ingehaalde besluit volgt er in hetzelfde bericht op. Alleen in de oude vorm (`BekendeToestand`) staat er geen einddatum. `verwerkt` en `nogTeVerwerken` wijzen naar regelingversies.
+
 4. revisie
 4.1 publicatie-xpo’s: niet van toepassing
 4.2 cvdr-en-cio-xpo's:

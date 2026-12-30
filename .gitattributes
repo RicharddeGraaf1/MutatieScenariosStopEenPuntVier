@@ -1,0 +1,2 @@
+# de hash in gio-1.xml hoort bij de exacte bytes van de gml, dus geen omzetting van regeleindes
+*.gml -text

@@ -1,0 +1,105 @@
+<lvbbu:UitleveringProefversieMededeling xmlns:lvbbu="https://standaarden.overheid.nl/lvbb/stop/uitlevering/" schemaversie="1.9.0">
+  <data:ExpressionIdentificatie xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+    <data:FRBRWork>/akn/nl/doc/gm0363/2023/MededelingRechtertje</data:FRBRWork>
+    <data:FRBRExpression>/akn/nl/doc/gm0363/2023/MededelingRechtertje/nld@2023-09-19</data:FRBRExpression>
+    <data:soortWork>/join/id/stop/work_025</data:soortWork>
+  </data:ExpressionIdentificatie>
+  <data:MededelingMetadata xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+    <data:eindverantwoordelijke>/tooi/id/gemeente/gm0363</data:eindverantwoordelijke>
+    <data:maker>/tooi/id/gemeente/gm0363</data:maker>
+    <data:officieleTitel>Mededeling verwerking uitspraak rechter</data:officieleTitel>
+    <data:onderwerpen>
+      <data:onderwerp>/tooi/def/concept/c_9d1917e9</data:onderwerp>
+    </data:onderwerpen>
+    <data:mededelingOverRefs>
+      <data:mededelingOver>/akn/nl/bill/gm0363/2023/besluitX_doel2/nld@2023-09-14;2</data:mededelingOver>
+    </data:mededelingOverRefs>
+    <data:soortMededeling>/tooi/def/thes/kern/c_04262aa6</data:soortMededeling>
+  </data:MededelingMetadata>
+  <consolidatie:Proefversies xmlns:consolidatie="https://standaarden.overheid.nl/stop/imop/consolidatie/">
+    <consolidatie:bekendOp>2023-09-19</consolidatie:bekendOp>
+    <consolidatie:ontvangenOp>2023-09-19</consolidatie:ontvangenOp>
+    <consolidatie:Proefversie>
+      <consolidatie:doelen>
+        <consolidatie:doel>/join/id/proces/gm0363/2023/initieelAanlevering_doel1</consolidatie:doel>
+        <consolidatie:doel>/join/id/proces/gm0363/2023/besluitX_doel2</consolidatie:doel>
+        <consolidatie:doel>/join/id/proces/gm0363/2023/rechterMededelingVerwerken</consolidatie:doel>
+      </consolidatie:doelen>
+      <consolidatie:instrumentVersie>/akn/nl/act/gm0363/2023/regelingWaarRechterUitspraakOverDoet/nld@14</consolidatie:instrumentVersie>
+    </consolidatie:Proefversie>
+  </consolidatie:Proefversies>
+  <lvbbu:RegelingVersie schemaversie="1.9.0">
+    <data:ExpressionIdentificatie xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+      <data:FRBRWork>/akn/nl/act/gm0363/2023/regelingWaarRechterUitspraakOverDoet</data:FRBRWork>
+      <data:FRBRExpression>/akn/nl/act/gm0363/2023/regelingWaarRechterUitspraakOverDoet/nld@14</data:FRBRExpression>
+      <data:soortWork>/join/id/stop/work_019</data:soortWork>
+    </data:ExpressionIdentificatie>
+    <data:RegelingVersieMetadata xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+      <data:versienummer>14</data:versienummer>
+    </data:RegelingVersieMetadata>
+    <tekst:RegelingCompact xmlns:tekst="https://standaarden.overheid.nl/stop/imop/tekst/">
+      <tekst:RegelingOpschrift eId="longTitle" wId="longTitle">
+        <tekst:Al>MededelingUitspraakRechter</tekst:Al>
+      </tekst:RegelingOpschrift>
+      <tekst:Lichaam eId="body" wId="body">
+        <tekst:Hoofdstuk eId="chp_1" wId="gm0363_1__chp_1">
+          <tekst:Kop>
+            <tekst:Label>Hoofdstuk</tekst:Label>
+            <tekst:Nummer>1</tekst:Nummer>
+            <tekst:Opschrift>Hoofdstuk 1</tekst:Opschrift>
+          </tekst:Kop>
+          <tekst:Artikel eId="chp_1__art_1" wId="gm0363_1__chp_1__art_1">
+            <tekst:Kop>
+              <tekst:Label>Artikel</tekst:Label>
+              <tekst:Nummer>1</tekst:Nummer>
+              <tekst:Opschrift>Artikel 1</tekst:Opschrift>
+            </tekst:Kop>
+            <tekst:Inhoud>
+              <tekst:Al>Inhoud van artikel 1 binnen hoofdstuk 1 binnen lichaam</tekst:Al>
+            </tekst:Inhoud>
+          </tekst:Artikel>
+          <tekst:Artikel eId="chp_1__art_2" wId="gm0363_1__chp_1__art_2">
+            <tekst:Kop>
+              <tekst:Label>Artikel</tekst:Label>
+              <tekst:Nummer>2</tekst:Nummer>
+              <tekst:Opschrift>Artikel 2</tekst:Opschrift>
+            </tekst:Kop>
+            <tekst:Inhoud>
+              <tekst:Al>Inhoud van <tekst:VerwijderdeTekst>het mooie artikel, </tekst:VerwijderdeTekst>artikel 2 binnen hoofdstuk 1 binnen lichaam</tekst:Al>
+            </tekst:Inhoud>
+          </tekst:Artikel>
+        </tekst:Hoofdstuk>
+      </tekst:Lichaam>
+      <tekst:Bijlage eId="cmp_ebc1" wId="gm0363_1__cmp_ebc1">
+        <tekst:Kop>
+          <tekst:Label>Bijlage</tekst:Label>
+          <tekst:Nummer>I</tekst:Nummer>
+          <tekst:Opschrift>Overzicht Informatieobjecten en/of Plaatjes</tekst:Opschrift>
+        </tekst:Kop>
+        <tekst:Divisietekst eId="cmp_ebc1__content_1" wId="gm0363_1__cmp_ebc1__content_1">
+          <tekst:Inhoud>
+            <tekst:Al>Het volgende informatie-object wordt vastgesteld:</tekst:Al>
+            <tekst:Al>Informatie-object <tekst:ExtIoRef eId="cmp_ebc1__content_1__ref_1" ref="/join/id/regdata/gm0363/2023/IO_2023091412_5759294_1-gio-1/nld@2023-09-14;1" wId="gm0363_1__cmp_ebc1__content_1__ref_1">/join/id/regdata/gm0363/2023/IO_2023091412_5759294_1-gio-1/nld@2023-09-14;1</tekst:ExtIoRef></tekst:Al>
+          </tekst:Inhoud>
+        </tekst:Divisietekst>
+      </tekst:Bijlage>
+    </tekst:RegelingCompact>
+  </lvbbu:RegelingVersie>
+  <lvbbu:AnnotatieBijProefversie>
+    <data:ExpressionIdentificatie xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+      <data:FRBRWork>/akn/nl/act/gm0363/2023/regelingWaarRechterUitspraakOverDoet</data:FRBRWork>
+      <data:FRBRExpression>/akn/nl/act/gm0363/2023/regelingWaarRechterUitspraakOverDoet/nld@14</data:FRBRExpression>
+      <data:soortWork>/join/id/stop/work_019</data:soortWork>
+    </data:ExpressionIdentificatie>
+    <data:RegelingMetadata xmlns:data="https://standaarden.overheid.nl/stop/imop/data/">
+      <data:eindverantwoordelijke>/tooi/id/gemeente/gm0363</data:eindverantwoordelijke>
+      <data:maker>/tooi/id/gemeente/gm0363</data:maker>
+      <data:officieleTitel>MededelingUitspraakRechter</data:officieleTitel>
+      <data:onderwerpen>
+        <data:onderwerp>/tooi/def/concept/c_9d1917e9</data:onderwerp>
+      </data:onderwerpen>
+      <data:soortRegeling>/join/id/stop/regelingtype_003</data:soortRegeling>
+      <data:soortBestuursorgaan>/tooi/def/thes/kern/c_2a7d8663</data:soortBestuursorgaan>
+    </data:RegelingMetadata>
+  </lvbbu:AnnotatieBijProefversie>
+</lvbbu:UitleveringProefversieMededeling>
