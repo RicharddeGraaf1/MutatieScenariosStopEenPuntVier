@@ -20,9 +20,10 @@ De doorleveringen van scenario 1 t/m 7 staan sinds 30-12-2026 in de vorm van uit
 | | vanaf 2023-03-01 | @2 | @2 | | |
 | 2.1 Initieel | vanaf 2022-01-01 | @1 | @1 | | |
 | 2.2 Wijziging | vanaf 2022-02-01 | @2 | @2 | | |
-| 2.3 Inhaalbesluit | 2022-01-15 tot 2022-02-01 | @3 | @3 | | |
+| 2.3 Inhaalbesluit | vanaf 2022-01-15, zonder totdatum | @3 | @3 | | |
 | | vanaf 2022-02-01 | @3 | | @2 | |
-| 2.4 Revisie | vanaf 2022-02-01 | @4 | @2, @4 | | |
+| 2.4 Revisie | 2022-01-15 tot 2022-02-01 | @3 | @3 | | |
+| | vanaf 2022-02-01 | @4 | @2, @4 | | |
 | 3.1 Initieel | vanaf 2025-08-01 | @1 | @1 | | |
 | 3.2 Besluit 1 | vanaf 2025-09-01 | @2 | @2 | | |
 | 3.3 Besluit 2 | vanaf 2025-09-01 | @2 | @2 | @3 | |
@@ -43,6 +44,8 @@ De doorleveringen van scenario 1 t/m 7 staan sinds 30-12-2026 in de vorm van uit
 | | vanaf 2025-08-01 | @14 | | @13 | |
 
 De tabel toont wat er per levering bij komt of verandert. Laad bij scenario 3 óf 4a óf 4b.
+
+De toestand van een inhaalbesluit heeft geen totdatum. Die komt pas bij de revisie, als het ingehaalde besluit verwerkt is.
 
 `nietVerwerkt` staat bij elke toestand vanaf het besluit waar de mededeling over gaat, tot de nieuwe toestand waarin de mededeling is verwerkt. Bij scenario 7 heeft 2025-06-01 dus geen markering: besluit X gold toen nog niet.
 

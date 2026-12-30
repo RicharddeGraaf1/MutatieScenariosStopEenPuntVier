@@ -37,7 +37,6 @@
         <consolidatie:juridischWerkendOp>
           <consolidatie:Periode>
             <consolidatie:vanaf>2022-01-15</consolidatie:vanaf>
-            <consolidatie:tot>2022-02-01</consolidatie:tot>
           </consolidatie:Periode>
         </consolidatie:juridischWerkendOp>
         <consolidatie:instrumentVersie>/akn/nl/act/gm0363/2025/R_2025071016_0503238/nld@3</consolidatie:instrumentVersie>
